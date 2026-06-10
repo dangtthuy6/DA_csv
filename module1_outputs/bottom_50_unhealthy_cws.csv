@@ -1,0 +1,51 @@
+description,main_group,sub_group,nds,cws,nova_level
+"Energy drink, sugar free (Monster)",Beverages,Soft & Energy Drinks,0.0,-4.0,4
+"Energy drink, sugar free (Mountain Dew AMP)",Beverages,Soft & Energy Drinks,0.0,-4.0,4
+"Energy drink, low calorie (Monster)",Beverages,Soft & Energy Drinks,0.0,-4.0,4
+"Energy drink, sugar-free (NOS)",Beverages,Soft & Energy Drinks,0.0,-4.0,4
+Energy drink (NOS),Beverages,Soft & Energy Drinks,0.0,-4.0,4
+Dietetic or low calorie hard candy,Snacks & Sweets,Candies & Chocolates,0.0,-4.0,4
+"Dietetic or low calorie candy, NFS",Snacks & Sweets,Candies & Chocolates,0.0,-4.0,4
+"Wax candy, liquid filled",Snacks & Sweets,Candies & Chocolates,0.04,-3.96,4
+Energy drink (Vault),Beverages,Soft & Energy Drinks,0.04,-3.96,4
+Vodka and soda,Beverages,Soft & Energy Drinks,0.08,-3.92,4
+Canadian Club and soda,Beverages,Soft & Energy Drinks,0.08,-3.92,4
+Whiskey and soda,Beverages,Soft & Energy Drinks,0.08,-3.92,4
+"Soft drink, cream soda",Dairy & Eggs,Cream & Sour Cream,0.11,-3.89,4
+Pancake syrup,Snacks & Sweets,Cakes & Pies,0.11,-3.89,4
+Hard candy,Snacks & Sweets,Candies & Chocolates,0.12,-3.88,4
+"Candy, NFS",Snacks & Sweets,Candies & Chocolates,0.12,-3.88,4
+"Pancake syrup, light",Snacks & Sweets,Cakes & Pies,0.21,-3.79,4
+"Soft drink, cream soda, diet",Dairy & Eggs,Cream & Sour Cream,0.29,-3.71,4
+Butterscotch hard candy,Snacks & Sweets,Candies & Chocolates,0.42,-3.58,4
+"Energy drink, sugar free (Vault)",Beverages,Soft & Energy Drinks,0.54,-3.46,4
+Energy drink (Rockstar),Beverages,Soft & Energy Drinks,0.71,-3.29,4
+Energy drink (Full Throttle),Beverages,Soft & Energy Drinks,0.76,-3.24,4
+"Energy drink, sugar free",Beverages,Soft & Energy Drinks,0.76,-3.24,4
+Energy drink (Mountain Dew AMP),Beverages,Soft & Energy Drinks,0.76,-3.24,4
+Energy drink (XS Gold Plus),Beverages,Soft & Energy Drinks,0.76,-3.24,4
+Energy drink (XS),Beverages,Soft & Energy Drinks,0.76,-3.24,4
+"Energy drink, sugar free (Rockstar)",Beverages,Soft & Energy Drinks,0.76,-3.24,4
+"Energy drink, sugar-free (Red Bull)",Beverages,Soft & Energy Drinks,0.76,-3.24,4
+Vodka and energy drink,Beverages,Soft & Energy Drinks,0.81,-3.19,4
+Energy drink (Monster),Beverages,Soft & Energy Drinks,0.95,-3.05,4
+Energy drink (Red Bull),Beverages,Soft & Energy Drinks,1.05,-2.95,4
+Energy Drink,Beverages,Soft & Energy Drinks,1.05,-2.95,4
+"Fruit punch, made with fruit juice and soda",Beverages,Fruit Juice & Drinks,1.37,-2.63,4
+Energy drink (Ocean Spray Cran-Energy Juice Drink),Beverages,Fruit Juice & Drinks,2.5,-1.5,4
+Energy drink (SoBe Energize Energy Juice Drink),Beverages,Fruit Juice & Drinks,2.66,-1.34,4
+Energy drink (No Fear Motherload),Beverages,Soft & Energy Drinks,3.34,-0.66,4
+"Fruit punch, made with soda, fruit juice, and sherbet or ice cream",Beverages,Fruit Juice & Drinks,3.34,-0.66,4
+"Energy drink, sugar free (No Fear)",Beverages,Soft & Energy Drinks,3.34,-0.66,4
+Energy drink (No Fear),Beverages,Soft & Energy Drinks,3.34,-0.66,4
+"Ice cream soda, flavors other than chocolate",Beverages,Soft & Energy Drinks,3.52,-0.48,4
+"Ice cream soda, chocolate",Beverages,Soft & Energy Drinks,3.93,-0.07,4
+Corn oil,Vegetables,Mixed & Other Vegetables,0.0,0.0,2
+Chocolate syrup,Beverages,Soft & Energy Drinks,0.0,0.0,1
+Cottonseed oil,Fats & Oils,Vegetable Oils,0.0,0.0,2
+Fruit juice drink,Beverages,Fruit Juice & Drinks,0.0,0.0,1
+Dietetic or low calorie mints,Other / Mixed,Unclassified,0.0,0.0,1
+Dietetic or low calorie gumdrops,Other / Mixed,Unclassified,0.0,0.0,1
+"Sugar substitute, monk fruit, powder",Fruits,Other Fruits,0.0,0.0,2
+"Tea, iced, bottled, black, unsweetened",Beverages,Tea Beverages,0.0,0.0,1
+"Tea, iced, bottled, black, decaffeinated, unsweetened",Beverages,Tea Beverages,0.0,0.0,1

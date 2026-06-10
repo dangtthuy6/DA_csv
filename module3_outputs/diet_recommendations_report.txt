@@ -1,0 +1,116 @@
+=====================================================================
+🎯 HỆ THỐNG GỢI Ý CHẾ ĐỘ ĂN THEO MỤC TIÊU SỨC KHỎE
+=====================================================================
+
+🌟 MỤC TIÊU: MUSCLE GAIN
+📝 Chế độ ăn giàu đạm hỗ trợ tăng cơ bắp và phát triển thể hình.
+-------------------------------------------------------------------------------------
+ 1. Shrimp, dried                                                        | Score: 7.883
+ 2. Halibut, smoked                                                      | Score: 6.165
+ 3. Beef liver, braised                                                  | Score: 6.152
+ 4. Beef liver, fried                                                    | Score: 5.059
+ 5. Trout, smoked                                                        | Score: 4.796
+ 6. Fried pork chunks, Puerto Rican style                                | Score: 4.723
+ 7. Veal cutlet or steak, NS as to cooking method, lean and fat eaten    | Score: 4.551
+ 8. Venison/deer ribs, cooked                                            | Score: 4.495
+ 9. Venison/deer, stewed                                                 | Score: 4.495
+10. Venison/deer, NFS                                                    | Score: 4.495
+
+=====================================================================================
+
+🌟 MỤC TIÊU: KETO DIET
+📝 Chế độ ăn rất thấp carb, giàu chất béo để vào trạng thái Ketosis.
+-------------------------------------------------------------------------------------
+ 1. Ghee, clarified butter                                               | Score: 5.147
+ 2. Almond oil                                                           | Score: 5.089
+ 3. Soybean oil                                                          | Score: 5.089
+ 4. Flaxseed oil                                                         | Score: 5.056
+ 5. Olive oil                                                            | Score: 5.052
+ 6. Industrial oil as ingredient in food                                 | Score: 5.051
+ 7. Lard                                                                 | Score: 5.051
+ 8. Wheat germ oil                                                       | Score: 5.051
+ 9. Vegetable oil, NFS                                                   | Score: 5.051
+10. Corn oil                                                             | Score: 5.051
+
+=====================================================================================
+
+🌟 MỤC TIÊU: HEART HEALTH
+📝 Chế độ ăn bảo vệ tim mạch, kiểm soát huyết áp và cholesterol.
+-------------------------------------------------------------------------------------
+ 1. Wheat bran, unprocessed                                              | Score: 7.908
+ 2. Cocoa powder, not reconstituted                                      | Score: 6.611
+ 3. Yeast                                                                | Score: 5.152
+ 4. Textured vegetable protein, dry                                      | Score: 5.100
+ 5. Flax seeds                                                           | Score: 4.441
+ 6. Chia seeds                                                           | Score: 4.441
+ 7. Wheat germ, plain                                                    | Score: 3.826
+ 8. Oat bran, uncooked                                                   | Score: 3.379
+ 9. Almonds, unroasted                                                   | Score: 2.825
+10. Cereal (Post Shredded Wheat)                                         | Score: 2.609
+
+=====================================================================================
+
+🌟 MỤC TIÊU: WEIGHT LOSS
+📝 Chế độ ăn kiểm soát calo, giàu chất xơ tạo no lâu.
+-------------------------------------------------------------------------------------
+ 1. Black beans, from canned, no added fat                               | Score: 2.995
+ 2. Passion fruit, raw                                                   | Score: 2.754
+ 3. Black beans, from dried, no added fat                                | Score: 2.202
+ 4. Beans, from dried, NS as to type, no added fat                       | Score: 2.186
+ 5. Raspberries, raw                                                     | Score: 2.158
+ 6. Raspberries, frozen                                                  | Score: 2.158
+ 7. Pinto beans, from dried, no added fat                                | Score: 2.126
+ 8. Split peas, from dried, no added fat                                 | Score: 2.073
+ 9. Lentils, from dried, no added fat                                    | Score: 2.060
+10. Artichoke, frozen, cooked, no added fat                              | Score: 1.913
+
+=====================================================================================
+
+🌟 MỤC TIÊU: DIABETES MANAGEMENT
+📝 Kiểm soát đường huyết cho người tiểu đường.
+-------------------------------------------------------------------------------------
+ 1. Nutritional powder mix (Kellogg's Special K20 Protein Water)         | Score: 6.658
+ 2. Nutritional powder mix, protein, NFS                                 | Score: 5.983
+ 3. Nutritional powder mix, whey based, NFS                              | Score: 5.983
+ 4. Wheat bran, unprocessed                                              | Score: 5.937
+ 5. Yeast                                                                | Score: 5.864
+ 6. Cocoa powder, not reconstituted                                      | Score: 5.544
+ 7. Tuna, fresh, dried                                                   | Score: 5.423
+ 8. Cereal (General Mills Fiber One)                                     | Score: 5.373
+ 9. Flax seeds                                                           | Score: 4.828
+10. Chia seeds                                                           | Score: 4.828
+
+=====================================================================================
+
+🌟 MỤC TIÊU: VEGAN NUTRITION
+📝 Chế độ ăn thuần chay cân bằng và giàu dinh dưỡng.
+-------------------------------------------------------------------------------------
+ 1. Soy nuts                                                             | Score: 12.070
+ 2. Nutritional powder mix, protein, soy based, NFS                      | Score: 11.191
+ 3. Cereal or granola bar, high fiber, coated with non-chocolate yogu    | Score: 8.510
+ 4. Oat bran, uncooked                                                   | Score: 7.924
+ 5. Almonds, unroasted                                                   | Score: 7.763
+ 6. Cereal (Kashi GOLEAN Crunch Honey Almond Flax)                       | Score: 7.709
+ 7. Nutritional powder mix (EAS Soy Protein Powder)                      | Score: 7.605
+ 8. Almonds, NFS                                                         | Score: 7.205
+ 9. Almond butter, lower sodium                                          | Score: 7.084
+10. Soy nut butter                                                       | Score: 7.084
+
+=====================================================================================
+
+🌟 MỤC TIÊU: CLEAN EATING
+📝 Ăn sạch, ưu tiên thực phẩm tự nhiên ít chế biến.
+-------------------------------------------------------------------------------------
+ 1. Nutritional powder mix (Kellogg's Special K20 Protein Water)         | Score: 8.869
+ 2. Nutritional powder mix, protein, NFS                                 | Score: 8.454
+ 3. Nutritional powder mix, whey based, NFS                              | Score: 8.454
+ 4. Wheat bran, unprocessed                                              | Score: 7.894
+ 5. Yeast                                                                | Score: 7.873
+ 6. Cereal (General Mills Fiber One)                                     | Score: 7.804
+ 7. Cocoa powder, not reconstituted                                      | Score: 7.483
+ 8. Tuna, fresh, dried                                                   | Score: 7.418
+ 9. Textured vegetable protein, dry                                      | Score: 7.361
+10. Beef liver, braised                                                  | Score: 7.312
+
+=====================================================================================
+
