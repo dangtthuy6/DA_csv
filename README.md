@@ -142,7 +142,7 @@ Mỗi module sau khi thực thi thành công sẽ tạo lập các thư mục t�
 Hệ thống tích hợp một Dashboard báo cáo động trên **Power BI Desktop** nhằm trực quan hóa toàn bộ cơ sở dữ liệu đã chuẩn hóa, biến các chỉ số thuật toán phức tạp từ Python (NDS, CWS, NOVA) thành các Insights hành động có thể tương tác trực tiếp.
 
 ### Kiến trúc Giao diện & Các Visual Cốt lõi
-### Màn hình 1: Overview & Trend (Góc nhìn Vĩ mô)
+### Dashboard Overview & Trend (Góc nhìn Vĩ mô)
 ![Overview & Trend Dashboard](Overview&Trend.png)
 
 #### Cấu trúc Kiến trúc & Cấu hình Kỹ thuật các Visual:
@@ -169,7 +169,7 @@ Hệ thống tích hợp một Dashboard báo cáo động trên **Power BI Desk
    * *Cấu hình trục:* Trục X (`X-axis`) sắp xếp theo 4 cấp độ can thiệp công nghiệp `processing_level`. Trục Y (`Y-axis`) đo lường tương quan giữa hai chỉ số: `Average of health_score` và `Average of nds`.
    * *Insight hành động:* Biểu đồ đóng vai trò chốt hạ luận điểm phân tích. Các cột đồ thị sụt giảm nghiêm trọng theo tiến trình từ trái qua phải (từ *Minimally processed / Unprocessed* sang *Ultra-processed / Processed*). Đây là bằng chứng trực quan chứng minh cho quy luật: *Sự can thiệp sâu của công nghiệp chế biến tỷ lệ nghịch hoàn toàn với điểm số sức khỏe tự nhiên của thực phẩm*.
 
-### Màn hình 2: Nutritional Profiler (Phân tích Chuyên sâu)
+### Dashboard Nutritional Profiler (Phân tích Chuyên sâu)
 ![Nutrition Dashboard](Nutrition.png)
 Dashboard được thiết kế theo quy chuẩn Executive Layout (Bộ lọc bên trái, Chỉ số tổng quan ở trên, Biểu đồ phân tích chuyên sâu ở trung tâm):
 
