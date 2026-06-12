@@ -1,0 +1,28 @@
+=================================================================
+📝 NHẬT KÝ HỆ THỐNG TRỢ LÝ DINH DƯỠNG HYBRID RAG NÂNG CAO
+=================================================================
+
+╔════════════════════════════════════════════════════════════╗
+ 🤖 AI NUTRITION COACHING HUB 
+╚════════════════════════════════════════════════════════════╝
+💬 Câu hỏi: "Món thịt bò hầm có tốt không?"
+🥩 Món ăn gốc: Beef jerky
+📊 Trạng thái (XGBoost): Unhealthy ❌ | 🏷️ Phù hợp chế độ: Muscle_Gain
+────────────────────────────────────────────────────────────
+🌟 ĐỀ XUẤT THAY THẾ TỐI ƯU (Hybrid Engine):
+ ➤ Món gợi ý: Scrambled eggs with jerked beef, Puerto Rican style
+ ➤ Calo: 259.8 kcal | Protein: 21.4g
+╚════════════════════════════════════════════════════════════╝
+
+╔════════════════════════════════════════════════════════════╗
+ 🤖 AI NUTRITION COACHING HUB 
+╚════════════════════════════════════════════════════════════╝
+💬 Câu hỏi: "Tôi muốn thay thế cơm trắng bằng món ăn lành mạnh hơn?"
+🥩 Món ăn gốc: Licorice
+📊 Trạng thái (XGBoost): Unhealthy ❌ | 🏷️ Phù hợp chế độ: Low_Sodium
+────────────────────────────────────────────────────────────
+🌟 ĐỀ XUẤT THAY THẾ TỐI ƯU (Hybrid Engine):
+ ➤ Món gợi ý: Cake, Ravani
+ ➤ Calo: 278.8 kcal | Protein: 3.8g
+╚════════════════════════════════════════════════════════════╝
+
